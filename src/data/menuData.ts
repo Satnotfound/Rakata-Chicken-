@@ -13,6 +13,13 @@ export const MENU_CATEGORIES: MenuCategory[] = [
   'Rice',
 ];
 
+const IMG_AYAM_GUNTING = '/assets/aistudio/Ayam_Gunting_6597f546.jpeg';
+const IMG_KENTANG_GORENG = '/assets/aistudio/Kentang_Goreng_eaef2cee.jpeg';
+const IMG_KENTANG_SPIRAL = '/assets/aistudio/Kentang_Spiral_321165fa.jpeg';
+const IMG_NASI_PUTIH = '/assets/aistudio/Nasi_Putih_d52b03e5.jpeg';
+const IMG_NASI_DAUN_JERUK = '/assets/aistudio/Nasi_Daun_Jeruk_95aa709f.jpeg';
+const IMG_MAGIC_WATER = '/assets/aistudio/Magic_Water_75102b9d.jpeg';
+
 export const MENU_PRODUCTS: MenuProduct[] = [
   {
     id: 'ayam-gunting',
@@ -20,7 +27,7 @@ export const MENU_PRODUCTS: MenuProduct[] = [
     category: 'Chicken',
     description:
       'Ayam gunting renyah dengan potongan praktis dan pilihan topping yang menggugah selera.',
-    image: '/assets/aistudio/WhatsApp_Image_2026-11-26_at_14.46.21__1__6597f546.jpeg',
+    image: IMG_AYAM_GUNTING,
     imageFit: 'contain',
     customizable: true,
     sizes: [
@@ -34,7 +41,7 @@ export const MENU_PRODUCTS: MenuProduct[] = [
     name: 'Kentang Goreng',
     category: 'Potato',
     description: 'Kentang goreng dengan tekstur renyah dan rasa gurih.',
-    image: '/assets/aistudio/WhatsApp_Image_2026-11-26_at_14.46.21__2__eaef2cee.jpeg',
+    image: IMG_KENTANG_GORENG,
     imageFit: 'contain',
     customizable: true,
     sizes: [
@@ -48,7 +55,7 @@ export const MENU_PRODUCTS: MenuProduct[] = [
     name: 'Kentang Spiral',
     category: 'Potato',
     description: 'Kentang spiral dengan bentuk unik dan tekstur renyah.',
-    image: '/assets/aistudio/WhatsApp_Image_2026-11-26_at_14.58.28_321165fa.jpeg',
+    image: IMG_KENTANG_SPIRAL,
     imageFit: 'contain',
     customizable: true,
     sizes: [{ id: 'reg', label: 'Regular', price: 15000 }],
@@ -59,7 +66,7 @@ export const MENU_PRODUCTS: MenuProduct[] = [
     category: 'Rice',
     description:
       'Nasi dengan pilihan rasa yang cocok dipadukan dengan ayam gunting.',
-    image: '/assets/aistudio/_______________replica__________________________________________________________________________d52b03e5.jpeg',
+    image: IMG_NASI_PUTIH,
     imageFit: 'cover',
     customizable: false,
     sizes: [{ id: 'std', label: 'Regular', price: 5000 }],
@@ -70,7 +77,7 @@ export const MENU_PRODUCTS: MenuProduct[] = [
     category: 'Rice',
     description:
       'Nasi dengan pilihan rasa yang cocok dipadukan dengan ayam gunting.',
-    image: '/assets/aistudio/Thai_Green_Rice__an_original_Thai_Recipe_from_LinsFood_95df0048.jpeg',
+    image: IMG_NASI_DAUN_JERUK,
     imageFit: 'cover',
     customizable: false,
     sizes: [{ id: 'std', label: 'Regular', price: 6000 }],
@@ -152,16 +159,6 @@ export const SAUCE_OPTIONS: SauceOption[] = [
   { id: 'cheese-sauce', name: 'Cheese Sauce' },
   { id: 'no-sauce', name: 'Tanpa Saus' },
 ];
-
-const IMG_AYAM_GUNTING =
-  '/assets/aistudio/WhatsApp_Image_2026-11-26_at_14.46.21__1__6597f546.jpeg';
-const IMG_KENTANG_GORENG =
-  '/assets/aistudio/WhatsApp_Image_2026-11-26_at_14.46.21__2__eaef2cee.jpeg';
-const IMG_KENTANG_SPIRAL =
-  '/assets/aistudio/WhatsApp_Image_2026-11-26_at_14.58.28_321165fa.jpeg';
-const IMG_NASI_PUTIH =
-  '/assets/aistudio/_______________replica__________________________________________________________________________d52b03e5.jpeg';
-const IMG_MAGIC_WATER = '/assets/aistudio/___1__75102b9d.jpeg';
 
 export const SPECIAL_PACKAGES: PackageItem[] = [
   {

@@ -1,7 +1,16 @@
 import React, { createContext, useContext, useEffect, useMemo, useState } from 'react';
+import { MENU_PRODUCTS, SPECIAL_PACKAGES } from '../data/menuData';
 import type { CartItem } from '../types/rakata';
 
 const CART_STORAGE_KEY = 'rakata_cart_v1';
+
+function resolveCurrentImage(item: CartItem): string {
+  const productMatch = MENU_PRODUCTS.find((p) => p.id === item.itemId);
+  if (productMatch) return productMatch.image;
+  const packageMatch = SPECIAL_PACKAGES.find((p) => p.id === item.itemId);
+  if (packageMatch) return packageMatch.image;
+  return item.image;
+}
 
 interface CartContextValue {
   items: CartItem[];
@@ -27,7 +36,11 @@ export function CartProvider({ children }: { children: React.ReactNode }) {
       const saved = window.localStorage.getItem(CART_STORAGE_KEY);
       if (!saved) return [];
       const parsed = JSON.parse(saved);
-      return Array.isArray(parsed) ? parsed : [];
+      if (!Array.isArray(parsed)) return [];
+      return parsed.map((item: CartItem) => ({
+        ...item,
+        image: resolveCurrentImage(item),
+      }));
     } catch {
       return [];
     }
